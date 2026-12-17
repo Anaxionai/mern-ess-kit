@@ -63,7 +63,7 @@ The first prints `1`. The second prints `[ 'localhost:27017 PRIMARY' ]`.
 
 - `railseat` after the `/` is the **database name**. MongoDB makes a database the first time you write to it, so there is no `createdb` step. Your capstone uses its own name: `mongodb://localhost:27017/capstone?replicaSet=rs0`. Your API's tests use none of these: they start their own MongoDB in memory (`mongodb-memory-server`).
 - `replicaSet=rs0` tells the driver to join the set `rs0` and send writes to its primary. Transactions need it.
-- The lab has **no user and no password**. It listens only on your laptop, and its data is practice data. Never run a database without a password on a real server: `deploy/README.md` keeps the server's MongoDB off the internet instead.
+- The lab has **no user and no password**. It listens only on your laptop, and its data is practice data. Never run a database without a password on a real server: `deploy/README.md` keeps MongoDB off the internet instead.
 
 Put the string in your project's `.env` file as `MONGODB_URI=...`, never in your code. Commit a `.env.example` with the same line.
 

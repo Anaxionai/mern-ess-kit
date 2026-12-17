@@ -6,8 +6,9 @@
 # SITE_ADDRESS comes from the web service's environment:
 #   - on your laptop, compose.yml sets SITE_ADDRESS: ":80", so Caddy serves plain HTTP
 #     on port 80 inside the container (http://localhost:8080 from your browser);
-#   - on the server, compose.prod.yml sets it to your DuckDNS name. Caddy then gets a
-#     Let's Encrypt certificate by itself and redirects http:// to https:// (308).
+#   - in task 8, compose.prod.yml keeps ":80": the Cloudflare tunnel brings the HTTPS;
+#   - on an optional AWS server, compose.aws.example.yml sets it to your DuckDNS name. Caddy
+#     then gets a Let's Encrypt certificate by itself and redirects http:// to https:// (308).
 #
 # AxReview cannot read a file with no extension: quote these lines in evidence.md.
 # Indent with tabs, as `caddy fmt` does.

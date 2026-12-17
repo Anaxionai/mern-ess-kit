@@ -1,13 +1,13 @@
 # Your capstone: two weeks, one product of your own
 
-In weeks 8 and 9 you build one small product of your own, with the same stack as RailSeat: **Node.js and TypeScript, Express 5 with Zod, MongoDB with Mongoose, and React**. In week 8 you plan it and build the core. In week 9 you package it with Docker Compose, put it on the internet over HTTPS for a day, tear the server down, and defend your work at the final gate (G3).
+In weeks 8 and 9 you build one small product of your own, with the same stack as RailSeat: **Node.js and TypeScript, Express 5 with Zod, MongoDB with Mongoose, and React**. In week 8 you plan it and build the core. In week 9 you package it with Docker Compose, put it on the internet over HTTPS for free, take it down again, and defend your work at the final gate (G3).
 
 ## The two weeks
 
 | Week | Module | What happens |
 |---|---|---|
 | 8 | CP1: plan and build | Two learn cards and a concept check (tasks 1 to 3). **Day 1, task 4:** choose a brief or pitch your own, write `PLAN.md`, and get your mentor's approval. Then tasks 5 to 9 (about 13 hours): the data model, the core API, its tests with the hard rule, the main screen and a second feature. Task 10 is a milestone review with your mentor. |
-| 9 | CP2: ship and defend | Learn cards on Compose, going live and telling your project's story. Then the whole app in Docker Compose, one end-to-end test, polish, a real deploy behind HTTPS with a budget alarm ([`deploy/README.md`](../deploy/README.md)), your portfolio, the README, a demo video and your three-minute talk. G3 is the final defence. |
+| 9 | CP2: ship and defend | Learn cards on Compose, going live and telling your project's story. Then the whole app in Docker Compose, one end-to-end test, polish, a free deploy behind HTTPS with a cost estimate, no card needed ([`deploy/README.md`](../deploy/README.md)), your portfolio, the README, a demo video and your three-minute talk. G3 is the final defence. |
 
 Every build task is generic, such as "Build the core API endpoints from your plan". **Your `PLAN.md` is the specification**: AxReview grades each task against your own plan, so two students' tasks look different.
 
@@ -23,13 +23,25 @@ Read the three briefs and pick one:
 
 Each brief gives the problem, its users, the hard rule with a worked example, feature ideas marked **core** or **extra**, the main entities, a seed-data idea and a hint about constraints. Each hard rule is the same kind of problem as RailSeat's "two people, one seat", so the unique index, the conditional update, the transaction and the 20-request test you wrote in P2 are your starting point.
 
-**An own pitch** is welcome if it keeps these rules. Your mentor approves it on day 1, before task 5:
+### Your own idea: the 11 rules
 
-- **One hard rule on a limited resource**: a slot, a seat, a copy, a room, a stock count. MongoDB must enforce it (a unique or partial unique index, or a conditional update), and a test must prove it.
-- **At most 6 Must stories.** More ideas go under Nice.
-- **About 13 build hours** for tasks 5 to 9. Cut stories until the Build plan fits.
-- **The course stack only**: Express and Zod, MongoDB with Mongoose, React with TypeScript, Docker Compose. Payments, file uploads, live updates, AI features, MongoDB Atlas and Kubernetes are out of scope.
-- **No real personal data**, no real money, and no data copied from a website that does not allow it.
+You may build your own idea instead of a brief, if it keeps **all** of these rules:
+
+1. **You can say who it is for**, in one sentence.
+2. **It has 2 or 3 kinds of user.** Say what each one needs.
+3. **It has one hard rule that MongoDB can enforce and a test can try to break.** Good rules protect something limited: a slot, a seat, a copy, a room, a stock count. A unique or partial unique index, or a conditional update, keeps it.
+4. **At most 6 Must stories.** More ideas go under Nice.
+5. **3 to 5 screens.**
+6. **About 13 hours** for tasks 05 to 09. Cut stories until the Build plan fits.
+7. **Only the tools this course taught:** Express and Zod, MongoDB with Mongoose, React with TypeScript, Docker Compose. Payments, file uploads, live updates, AI features, MongoDB Atlas and Kubernetes are out of scope.
+8. **Free tools only.** No paid service, and nothing that asks for a payment card.
+9. **Made-up data only.** Never real people's data, and nothing copied from a website that does not allow it.
+10. **Your own idea.** Not a copy of a course project (PaisaLens, Match Centre, RailSeat) or of a tutorial.
+11. **Your mentor approves it in writing before task 05.**
+
+In `PLAN.md`, write "Own pitch" and fill in `## Own idea check`: the numbers 1 to 11, each with one sentence that shows how your idea meets the rule. Then show your mentor. They approve it with you, and you write `Approved by <name> on <date>` under `## Product`.
+
+**No approval by the end of day 1? Take a kit brief.** The briefs are already the right size, and you can still make one yours with your own users and stories.
 
 **Sign-in is optional.** You built sign-up and log-in in RailSeat (P2 task 22), and you may reuse it. A product that uses two or three seeded demo users (for example a `X-User-Id` header or a user picker on the main screen) is fine, if the plan says so.
 
@@ -66,7 +78,7 @@ Everything for the product lives in one `capstone/` folder inside each task fold
                        seed/seed.ts, tests/, package.json, package-lock.json, tsconfig.json
     web/               React + TypeScript (Vite), and from CP2 its Dockerfile and Caddyfile
     compose.yml        CP2: db, api and web
-    compose.prod.yml   CP2: the server's override (from deploy/compose.prod.example.yml)
+    compose.prod.yml   CP2: the production override (from deploy/compose.prod.example.yml)
     deploy/            CP2: DEPLOY.md and COST.md
   evidence.md          pasted command output, at the task folder's root
   EXPLAIN.md, TALK.md  in the tasks that ask for them
@@ -116,7 +128,7 @@ In week 9 you give a three-minute talk and a live demo, then answer questions. B
 
 - show the hard rule holding, and the test that proves it;
 - explain your collections and indexes, one endpoint and one screen, line by line;
-- show the deploy evidence: the budget alarm, the HTTPS checks, the cost record and the teardown.
+- show the deploy evidence: the HTTPS checks, the cost estimate and the proof that you took it down.
 
 ## Data and privacy
 
