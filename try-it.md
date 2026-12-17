@@ -62,4 +62,4 @@ A site that needs an account says so in its row.
 
 | Site | Address | Use it for |
 |---|---|---|
-| AWS Pricing Calculator | https://calculator.aws/ | Estimate what your capstone server costs each month (CP2). No sign-in needed. |
+| AWS Pricing Calculator | https://calculator.aws/ | Estimate what your capstone would cost on a small server for a month (CP2). No sign-in needed, and you buy nothing. |

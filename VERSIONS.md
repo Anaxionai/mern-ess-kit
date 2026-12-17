@@ -61,7 +61,8 @@ These are pinned in [`cloudlab/docker-compose.yml`](cloudlab/docker-compose.yml)
 | What | Version | Notes |
 |---|---|---|
 | Server operating system | Ubuntu Server 24.04 LTS | The image in the EC2 console's Quick Start list |
-| Docker on the server | the current Docker Engine and Compose plugin | Installed with Docker's script, `get.docker.com`, as [`deploy/README.md`](deploy/README.md) shows |
+| The tunnel for the public address | `cloudflared`, the current release (now 2026.12.1) | installed with winget | `Cloudflare.cloudflared`, or the container `cloudflare/cloudflared:latest`. Checked 17 December 2026. Free, no account. See [`deploy/README.md`](deploy/README.md) |
+| Docker on an optional AWS server | the current Docker Engine and Compose plugin | Installed with Docker's script, `get.docker.com`, as [`deploy/AWS-OPTIONAL.md`](deploy/AWS-OPTIONAL.md) shows |
 
 ## GitHub Actions (P1)
 

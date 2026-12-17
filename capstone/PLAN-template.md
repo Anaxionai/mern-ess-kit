@@ -1,7 +1,7 @@
 # Capstone plan
 
 > **How to use this file.** In CP1 task 4, copy it into your task folder as `capstone/PLAN.md`. Task 4 fills every part except `## Data model` (task 5) and `## API endpoints` (task 6). Copy `capstone/` forward into every capstone task folder.
-> Keep every `##` heading exactly as it is, in this order: AxReview finds each part by its heading, and grades your build tasks against this plan.
+> Keep every `##` heading exactly as it is, in this order (only `## Own idea check` may go): AxReview finds each part by its heading, and grades your build tasks against this plan.
 > Lines that start with `>` are guidance. Delete them when you finish a part.
 > Never put real personal data in the plan: no real names, phone numbers, Aadhaar or PAN numbers, addresses or medical details.
 
@@ -21,6 +21,22 @@
 - 
 
 Approved by <mentor's name> on <date>
+
+## Own idea check
+
+> Only for your own idea. With a kit brief, delete this heading and its list. For each of the 11 rules in `capstone/README.md` of the course kit, write one sentence that shows how your idea meets it.
+
+1. Who it is for: 
+2. The kinds of user: 
+3. The hard rule: 
+4. 6 Must at most: 
+5. The size (screens, features or zones): 
+6. The hours: 
+7. Only taught tools: 
+8. Free, no card: 
+9. Made-up data: 
+10. Not a copy: 
+11. The approval: 
 
 ## Hard rule
 
