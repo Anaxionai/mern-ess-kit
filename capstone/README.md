@@ -39,7 +39,7 @@ You may build your own idea instead of a brief, if it keeps **all** of these rul
 10. **Your own idea.** Not a copy of a course project (PaisaLens, Match Centre, RailSeat) or of a tutorial.
 11. **Your mentor approves it in writing before task 05.**
 
-In `PLAN.md`, write "Own pitch" and fill in `## Own idea check`: the numbers 1 to 11, each with one sentence that shows how your idea meets the rule. Then show your mentor. They approve it with you, and you write `Approved by <name> on <date>` under `## Product`.
+In `PLAN.md`, write "Own pitch" and fill in `## Own idea check`: the numbers 1 to 11, each with one sentence that shows how your idea meets the rule. Then show your mentor. They approve it with you, and you write `Approved by <name> on <date>` under `## Product`. Write your mentor's real name and the day's date: a placeholder such as "Mentor Test", or a date in the future, does not count.
 
 **No approval by the end of day 1? Take a kit brief.** The briefs are already the right size, and you can still make one yours with your own users and stories.
 
